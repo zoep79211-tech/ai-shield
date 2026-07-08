@@ -1,0 +1,39 @@
+{
+  "slug": "sapling-ai",
+  "name": "Sapling",
+  "tagline": "Real-time AI detection for customer support and CRM workflows.",
+  "summary": "Sapling is an AI writing assistant and detector that integrates natively into Salesforce, Zendesk, HubSpot, and other CRM platforms. It detects AI-generated content in customer communications in real time, making it relevant for compliance, quality assurance, and brand voice consistency in support teams.",
+  "description": "Sapling occupies an unusual niche in the AI detection landscape: it is aimed at business operations rather than academic integrity. The primary use case is monitoring and flagging AI-generated content in customer-facing communications — support tickets, sales emails, live chat — where authenticity and brand consistency matter.\n\nThe CRM integrations are the core differentiator. Sapling embeds directly into the agent interface of Salesforce Service Cloud, Zendesk, HubSpot, Intercom, and several other platforms. Agents see detection indicators inline, without switching tools, which makes it practical for high-volume support environments where checking each response separately would be impractical.\n\nThe real-time detection mode analyses text as it is being written or pasted, providing immediate feedback. This is different from the document-upload model of most detectors and better suited to the asynchronous, conversation-by-conversation nature of support workflows.\n\nSapling also includes grammar and autocomplete features, positioning it as a broader writing assistant rather than a dedicated detector. This means the detection capability is bundled with other tools that support teams are already motivated to use, lowering the adoption barrier compared to a standalone detection product.\n\nThe API allows custom integrations for organisations with non-standard tech stacks. The free tier covers individual use with rate limits; team and enterprise plans unlock higher volumes, admin controls, and dedicated support.",
+  "website": "https://sapling.ai",
+  "category": {
+    "id": "ai-detection",
+    "name": "AI Detection"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "rank": 10,
+  "tags": [
+    "ai-detection",
+    "enterprise",
+    "api",
+    "crm-integration",
+    "salesforce",
+    "zendesk",
+    "real-time",
+    "customer-support",
+    "freemium",
+    "grammar-check"
+  ],
+  "topPickFor": [
+    "Customer Support Managers",
+    "CRM Administrators",
+    "QA Teams",
+    "Compliance Officers",
+    "Sales Managers"
+  ],
+  "dateAdded": "2025-01-01",
+  "emoji": "🌱",
+  "logo": null,
+  "whyIncluded": "Sapling is the only detector in this list that runs inside CRM platforms like Salesforce and Zendesk, catching AI-generated customer communications in real time. A niche use case, but no other tool covers it.",
+  "verified": false
+}

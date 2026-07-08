@@ -1,0 +1,31 @@
+{
+  "slug": "meta-ai",
+  "name": "Meta AI",
+  "tagline": "Meta's AI assistant, built into WhatsApp, Instagram, and Facebook.",
+  "summary": "Meta AI is Meta's chatbot, built on the open-weight Llama model family and integrated directly into WhatsApp, Instagram, Messenger, and Facebook. It's one of the most widely accessed AI assistants purely by virtue of platform reach.",
+  "description": "Meta AI runs on Meta's Llama model family and is embedded across Meta's entire app ecosystem — WhatsApp, Instagram Direct, Messenger, and Facebook all surface it as a built-in assistant, alongside a standalone app and website. That distribution makes it one of the most-used AI assistants globally, even among people who've never deliberately sought out an AI chatbot.\n\nCapabilities cover standard chat, image generation and editing, and web-grounded answers for current-events questions. Inside WhatsApp and Instagram specifically, Meta AI can be summoned mid-conversation to answer questions, generate images to share, or get information without leaving the chat thread.\n\nThe underlying Llama models are also released with open weights, which — like Mistral, Qwen, and DeepSeek — means Llama-derived text shows up in a wide range of third-party products that fine-tune or build on top of it, not just in Meta's own apps.\n\nFor this directory, Meta AI is relevant for its sheer reach: because it's embedded in the messaging apps billions of people already use daily, AI-generated text from Meta AI (image captions, chat replies, generated posts) appears in far more everyday contexts than output from a dedicated chatbot site, which matters for anyone doing broad content-authenticity checks on social platforms.",
+  "website": "https://www.meta.ai",
+  "category": {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots"
+  },
+  "price": "Free",
+  "featured": false,
+  "rank": 45,
+  "tags": [
+    "ai-chatbot",
+    "llm",
+    "meta",
+    "llama",
+    "whatsapp",
+    "instagram",
+    "open-weight",
+    "free"
+  ],
+  "topPickFor": ["WhatsApp Users", "Instagram Users", "Social Media Managers"],
+  "whyIncluded": "Meta AI's built-in presence across WhatsApp, Instagram, and Facebook gives it reach far beyond a typical standalone chatbot, making Llama-derived text a common, easy-to-overlook source in social and messaging content.",
+  "dateAdded": "2026-07-08",
+  "emoji": "📘",
+  "logo": null,
+  "verified": true
+}

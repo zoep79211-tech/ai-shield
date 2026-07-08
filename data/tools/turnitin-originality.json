@@ -1,0 +1,22 @@
+{
+  "slug": "turnitin-originality",
+  "name": "Turnitin Originality Report",
+  "tagline": "Institutional plagiarism and AI detection in one workflow.",
+  "summary": "Turnitin's Originality Report is the gold standard for educational institutions, combining plagiarism and AI detection in a single verified submission workflow.",
+  "description": "Turnitin has evolved beyond plagiarism detection to include AI-generated content identification directly in the Originality Report. When students submit work through Turnitin-integrated learning platforms, they get scores for both plagiarism and suspected AI generation.\n\nUsed by over 16,000 institutions globally, Turnitin's integration of AI detection into the existing plagiarism workflow makes adoption seamless for schools already using the platform. The verified detection helps educators make informed decisions about student work.",
+  "website": "https://www.turnitin.com/products/originality",
+  "category": {
+    "id": "academic-plagiarism",
+    "name": "Academic Plagiarism Detection"
+  },
+  "price": "Enterprise",
+  "featured": false,
+  "verified": true,
+  "rank": 31,
+  "tags": ["academic", "plagiarism", "ai-detection", "enterprise", "lms-integrated"],
+  "topPickFor": ["Universities", "Schools", "Academic Institutions"],
+  "whyIncluded": "Turnitin's Originality Report represents the institutional standard where plagiarism and AI detection are now integrated into one verified workflow.",
+  "dateAdded": "2026-07-08",
+  "emoji": "✅",
+  "logo": null
+}

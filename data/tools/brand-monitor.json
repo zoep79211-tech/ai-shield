@@ -1,0 +1,22 @@
+{
+  "slug": "brand-monitor",
+  "name": "Brand Monitor",
+  "tagline": "Content monitoring and AI-generated brand impersonation detection.",
+  "summary": "Brand Monitor watches the web for brand-impersonating content and detects AI-generated fake reviews and posts mimicking your brand.",
+  "description": "Brand Monitor continuously scans the internet for content impersonating your brand, with AI detection capabilities to identify automatically-generated fake reviews, product descriptions, and social media posts that mimic your brand voice.\n\nUseful for brand protection teams monitoring for counterfeits and AI-generated misinformation. The platform combines web monitoring with AI detection to catch both human-created and machine-generated brand impersonation.",
+  "website": "https://www.brandmonitor.com",
+  "category": {
+    "id": "brand-protection",
+    "name": "Brand Protection"
+  },
+  "price": "Paid",
+  "featured": false,
+  "verified": false,
+  "rank": 29,
+  "tags": ["brand-protection", "monitoring", "ai-detection", "fake-reviews"],
+  "topPickFor": ["Brand Managers", "Legal Teams", "E-commerce Platforms"],
+  "whyIncluded": "Brand Monitor addresses brand protection use cases where AI-generated impersonation and fake content are rising threats.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🛡️",
+  "logo": null
+}

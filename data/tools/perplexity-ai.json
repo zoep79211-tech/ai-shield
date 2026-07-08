@@ -1,0 +1,31 @@
+{
+  "slug": "perplexity-ai",
+  "name": "Perplexity AI",
+  "tagline": "AI-powered answer engine that cites its sources instead of just chatting.",
+  "summary": "Perplexity is an AI answer engine that searches the web in real time and returns a sourced, cited summary instead of a list of links — positioned as an alternative to traditional search rather than a general chatbot.",
+  "description": "Perplexity's core idea is different from ChatGPT, Claude, or Gemini: instead of a general-purpose conversational assistant, it's built specifically to answer questions by searching the live web and synthesizing a cited response, with footnoted links back to sources for every claim. That citation-first approach is the product's main differentiator and its main pitch as a search replacement.\n\nThe product supports follow-up questions within a research thread, a \"Pro\" mode that runs deeper multi-step research across more sources, and Spaces for organizing ongoing research projects. It can also generate images and, in Pro tiers, choose between underlying models (including GPT, Claude, and its own in-house models) for a given query.\n\nBecause every answer is grounded in retrieved web content and presented with citations, Perplexity's output reads differently from a typical chatbot response — closer to a cited summary than freeform prose — which affects how it interacts with AI detectors trained mostly on conversational chatbot text.\n\nFor this directory, Perplexity is relevant both as a fast-growing source of AI-synthesized content (used heavily for research, fact-checking, and increasingly as a Google Search substitute) and as a genuinely different writing style worth knowing about when interpreting detection results on research-style or citation-heavy content.",
+  "website": "https://www.perplexity.ai",
+  "category": {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "rank": 47,
+  "tags": [
+    "ai-chatbot",
+    "answer-engine",
+    "search",
+    "perplexity",
+    "citations",
+    "research",
+    "freemium",
+    "api"
+  ],
+  "topPickFor": ["Researchers", "Students", "Journalists", "Fact-Checkers"],
+  "whyIncluded": "Perplexity's citation-first, search-grounded output reads differently from typical chatbot prose, making it a useful edge case for understanding how AI detectors handle research-style, source-cited content.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🔍",
+  "logo": null,
+  "verified": true
+}

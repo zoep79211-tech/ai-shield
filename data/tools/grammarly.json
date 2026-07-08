@@ -1,0 +1,22 @@
+{
+  "slug": "grammarly",
+  "name": "Grammarly",
+  "tagline": "AI writing assistant with plagiarism detection and tone analysis.",
+  "summary": "Grammarly is a comprehensive writing assistant that combines grammar checking, plagiarism detection, and AI-generated content identification in one tool.",
+  "description": "Grammarly goes beyond grammar checking to analyze writing clarity, tone, engagement, and originality. The Grammarly Premium plan includes plagiarism detection that checks against billions of web pages and academic sources.\n\nRecently, Grammarly added AI-generated content detection capabilities, analyzing writing patterns to identify text likely written by AI assistants like ChatGPT, Claude, or Gemini. While not its primary feature, this addition makes Grammarly a multi-purpose writing verification tool.",
+  "website": "https://www.grammarly.com",
+  "category": {
+    "id": "writing-assistant",
+    "name": "Writing Assistant"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "verified": true,
+  "rank": 16,
+  "tags": ["writing-assistant", "plagiarism", "ai-detection", "freemium", "browser-extension"],
+  "topPickFor": ["Students", "Professionals", "Content Writers"],
+  "whyIncluded": "Grammarly is primarily a writing assistant, but its addition of plagiarism and basic AI detection makes it worth knowing about for writers who want one tool that covers multiple verification needs.",
+  "dateAdded": "2026-07-08",
+  "emoji": "✍️",
+  "logo": null
+}

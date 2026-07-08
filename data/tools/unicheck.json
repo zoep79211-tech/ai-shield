@@ -1,0 +1,22 @@
+{
+  "slug": "unicheck",
+  "name": "Unicheck",
+  "tagline": "Academic plagiarism detection with LMS integrations.",
+  "summary": "Unicheck is a plagiarism detection platform built for educational institutions, offering deep integrations with learning management systems and AI-assisted plagiarism detection.",
+  "description": "Unicheck combines traditional plagiarism detection with machine learning to identify potential AI-assisted or heavily paraphrased submissions. It integrates natively with Canvas, Blackboard, Moodle, Google Classroom, and other major LMS platforms.\n\nThe platform analyzes writing style anomalies, suspicious paraphrasing patterns, and uses its AI module to flag submissions that may have been generated or heavily assisted by AI tools. Unicheck is specifically designed for the academic workflow, making it popular in educational institutions worldwide.",
+  "website": "https://unicheck.com",
+  "category": {
+    "id": "academic-plagiarism",
+    "name": "Academic Plagiarism Detection"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "verified": false,
+  "rank": 17,
+  "tags": ["academic", "plagiarism", "ai-detection", "lms-integration", "canvas", "blackboard", "moodle"],
+  "topPickFor": ["Universities", "Schools", "Academic Institutions"],
+  "whyIncluded": "Unicheck fills a gap for institutions needing deep LMS integration. Its AI detection component works alongside plagiarism detection, making it a single solution for academic integrity verification.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🎓",
+  "logo": null
+}

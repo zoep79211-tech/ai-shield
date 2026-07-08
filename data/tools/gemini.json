@@ -1,0 +1,31 @@
+{
+  "slug": "gemini",
+  "name": "Gemini",
+  "tagline": "Google's multimodal AI assistant, integrated across Search, Workspace, and Android.",
+  "summary": "Gemini is Google's AI chatbot and model family, built for multimodal input (text, images, audio, video) and deep integration with Google's own products — Docs, Gmail, Sheets, and Search's AI Overviews.",
+  "description": "Gemini is Google's answer to ChatGPT and Claude, and its biggest practical advantage is distribution: it's built into Search's AI Overviews, Gmail's Smart Compose, Google Docs, and Android's assistant layer, which means a huge amount of Gemini-generated text reaches readers without anyone deliberately opening a chatbot.\n\nThe model family (Gemini 2.5/3 Pro, Flash, and lightweight variants) is natively multimodal, meaning it was trained to handle text, images, audio, and video together rather than bolting on separate models for each. This shows up in practical features like analyzing a screenshot, summarizing a YouTube video, or reasoning over a PDF with embedded charts in a single request.\n\nFor this directory, Gemini matters for the same reason ChatGPT does: it's one of the highest-volume sources of AI-generated text that detectors are built to catch, and its deep integration into everyday Google products means a lot of that text ends up in places — emails, docs, search-adjacent content — where detection matters for entirely mundane reasons, not just academic integrity.\n\nFree access is available to anyone with a Google account with usage limits; Google AI Pro and Ultra plans raise limits and unlock the most capable models plus deeper Workspace integration.",
+  "website": "https://gemini.google.com",
+  "category": {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots"
+  },
+  "price": "Freemium",
+  "featured": true,
+  "rank": 39,
+  "tags": [
+    "ai-chatbot",
+    "llm",
+    "google",
+    "gemini",
+    "multimodal",
+    "writing",
+    "freemium",
+    "api"
+  ],
+  "topPickFor": ["Google Workspace Users", "General Users", "Researchers"],
+  "whyIncluded": "Gemini's deep integration into Search, Gmail, and Workspace makes it one of the most common sources of AI-generated text encountered outside a dedicated chatbot interface, which is directly relevant to why detection matters.",
+  "dateAdded": "2026-07-08",
+  "emoji": "✨",
+  "logo": null,
+  "verified": true
+}

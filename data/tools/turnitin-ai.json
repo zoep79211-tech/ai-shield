@@ -1,0 +1,37 @@
+{
+  "slug": "turnitin-ai",
+  "name": "Turnitin AI",
+  "tagline": "Institutional AI writing detection integrated into the world\\'s leading plagiarism platform.",
+  "summary": "Turnitin added AI writing detection to its established plagiarism platform in 2023. Used by over 16,000 institutions in 140+ countries, it provides AI detection alongside originality checking in the same workflow educators already use. Pricing is institutional — individual access is not available.",
+  "description": "Turnitin's AI detection capability launched in April 2023, adding a dedicated AI writing indicator to the originality reports that millions of educators already use. The integration is seamless for institutions already on the platform — no new tool to learn, no separate login, no change to the submission workflow.\n\nThe detection model flags text as potentially AI-generated at the paragraph level, alongside the existing similarity percentage. Instructors see a combined view: how much of the document resembles published sources (plagiarism) and how much reads as AI-generated (AI writing). The two scores are independent — a document can score high on one, both, or neither.\n\nTurnitin's AI detection accuracy in independent testing has been competitive with dedicated detectors, though the company publishes its own internal benchmarks rather than third-party audits. The false positive rate has been a documented concern: in 2023 several high-profile cases emerged of students disputing AI flags, leading Turnitin to add a manual review workflow and lower its confidence thresholds.\n\nBecause Turnitin is enterprise-licensed, it is not accessible to individual educators or students outside an institutional subscription. The tool's value is inseparable from the broader Turnitin ecosystem — it is most useful when an institution already relies on Turnitin for originality checking and wants AI detection without adding a separate vendor.",
+  "website": "https://turnitin.com",
+  "category": {
+    "id": "ai-detection",
+    "name": "AI Detection"
+  },
+  "price": "Enterprise",
+  "featured": false,
+  "rank": 5,
+  "tags": [
+    "ai-detection",
+    "plagiarism",
+    "enterprise",
+    "academic",
+    "institutional",
+    "bulk-upload",
+    "lms-integration",
+    "similarity-check",
+    "education"
+  ],
+  "topPickFor": [
+    "University Administrators",
+    "School Districts",
+    "Academic Publishers",
+    "Institutional Researchers"
+  ],
+  "dateAdded": "2025-01-01",
+  "emoji": "🎓",
+  "logo": null,
+  "whyIncluded": "For most universities the question is not which detector to buy but whether the one already embedded in their workflow is good enough. Turnitin’s AI detection lives inside the plagiarism platform 16,000+ institutions already use, so it belongs in any honest comparison.",
+  "verified": true
+}

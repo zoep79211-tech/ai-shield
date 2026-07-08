@@ -1,0 +1,22 @@
+{
+  "slug": "humantic-ai",
+  "name": "Humantic AI",
+  "tagline": "Sales intelligence platform with AI writing analysis.",
+  "summary": "Humantic AI uses AI to analyze communication patterns and detect AI-generated outreach in sales and business contexts.",
+  "description": "Humantic AI is primarily a sales intelligence tool, but it includes AI detection capabilities for analyzing prospect communications and identifying AI-generated sales messages. Sales teams use it to understand prospect communication styles and detect inauthentic outreach.\n\nThe platform analyzes email tone, communication patterns, and writing authenticity, flagging potentially AI-generated or template-heavy messages that may indicate spam or low-quality outreach.",
+  "website": "https://www.humantic.ai",
+  "category": {
+    "id": "sales-intelligence",
+    "name": "Sales Intelligence"
+  },
+  "price": "Paid",
+  "featured": false,
+  "verified": false,
+  "rank": 28,
+  "tags": ["sales", "ai-detection", "communication-analysis", "business"],
+  "topPickFor": ["Sales Teams", "Business Development", "Compliance"],
+  "whyIncluded": "Humantic AI brings AI detection to the sales/business intelligence space, useful for identifying automated or AI-generated outreach.",
+  "dateAdded": "2026-07-08",
+  "emoji": "💼",
+  "logo": null
+}

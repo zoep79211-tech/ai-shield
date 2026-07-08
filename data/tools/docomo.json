@@ -1,0 +1,22 @@
+{
+  "slug": "docomo",
+  "name": "DocOmo",
+  "tagline": "Enterprise document authenticity and plagiarism verification.",
+  "summary": "DocOmo combines plagiarism detection with document authenticity verification and AI content identification for enterprise use.",
+  "description": "DocOmo is built for enterprises and institutions that need comprehensive document verification. Beyond plagiarism detection, it verifies document authenticity, tracks content modifications, and uses AI to identify artificially-generated or heavily assisted content.\n\nThe platform is designed for compliance, legal review, and content management workflows where proof of originality and authenticity is critical. DocOmo's enterprise focus means higher price point but deeper features and support.",
+  "website": "https://www.docomo.ai",
+  "category": {
+    "id": "enterprise-verification",
+    "name": "Enterprise Verification"
+  },
+  "price": "Enterprise",
+  "featured": false,
+  "verified": false,
+  "rank": 20,
+  "tags": ["enterprise", "plagiarism", "authenticity", "ai-detection", "compliance"],
+  "topPickFor": ["Enterprise", "Legal Teams", "Compliance Officers"],
+  "whyIncluded": "DocOmo addresses the enterprise segment where document authenticity and AI detection must be combined with legal compliance and audit trails.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🏢",
+  "logo": null
+}

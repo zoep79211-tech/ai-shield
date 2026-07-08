@@ -1,0 +1,22 @@
+{
+  "slug": "similarity-checker",
+  "name": "Similarity Checker",
+  "tagline": "Free online similarity detection and plagiarism checker.",
+  "summary": "Similarity Checker is a lightweight, free plagiarism detection tool for students and educators needing quick content verification.",
+  "description": "Similarity Checker provides free online plagiarism detection against web content and academic databases. The tool is designed for simplicity and speed, offering instant results for text pasted directly into the interface.\n\nWhile not as advanced as enterprise solutions, Similarity Checker's strength is its accessibility—no signup required, no credits system, and completely free for basic checking. It's particularly useful for students doing initial verification before submission.",
+  "website": "https://www.similaritychecker.com",
+  "category": {
+    "id": "plagiarism-detection",
+    "name": "Plagiarism Detection"
+  },
+  "price": "Free",
+  "featured": false,
+  "verified": false,
+  "rank": 21,
+  "tags": ["free", "plagiarism", "no-signup", "instant-check", "simple"],
+  "topPickFor": ["Students", "Teachers"],
+  "whyIncluded": "Similarity Checker is another good free option for academic plagiarism checking, valuable for those who want quick results without signup or account management.",
+  "dateAdded": "2026-07-08",
+  "emoji": "⚖️",
+  "logo": null
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "sudowrite",
+  "name": "Sudowrite",
+  "tagline": "AI writing assistant with human writing detection.",
+  "summary": "Sudowrite is an AI writing tool for authors that includes features to help distinguish human-written from AI-generated content.",
+  "description": "Sudowrite is primarily an AI writing assistant for novelists and content creators, but it includes analysis tools to detect AI-generated text within documents. Users can analyze their own work or submitted content to identify sections that may have been AI-generated.\n\nWhile meant as a writing aid rather than a detection tool, Sudowrite's analysis capabilities make it useful for authors who want to identify AI-assisted passages in manuscripts.",
+  "website": "https://www.sudowrite.com",
+  "category": {
+    "id": "writing-tools",
+    "name": "Writing Tools"
+  },
+  "price": "Paid",
+  "featured": false,
+  "verified": false,
+  "rank": 35,
+  "tags": ["writing-assistant", "ai-detection", "authors", "creative-writing"],
+  "topPickFor": ["Authors", "Novelists", "Creative Writers"],
+  "whyIncluded": "Sudowrite serves the creative writing community where authors need to understand and manage AI-generated text in their own work.",
+  "dateAdded": "2026-07-08",
+  "emoji": "✒️",
+  "logo": null
+}

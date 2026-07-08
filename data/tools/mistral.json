@@ -1,0 +1,31 @@
+{
+  "slug": "mistral",
+  "name": "Mistral AI",
+  "tagline": "European open-weight AI models, from a lightweight assistant to enterprise-grade LLMs.",
+  "summary": "Mistral AI is a French AI lab offering both a consumer chat app (Le Chat) and a family of open-weight and commercial models. Popular in Europe for GDPR-friendly hosting options and for developers who want permissively licensed open-weight models.",
+  "description": "Mistral AI is one of the highest-profile European alternatives to the US/China-dominated frontier-model landscape. It offers Le Chat, a consumer chatbot comparable to ChatGPT or Claude, alongside an API and a lineup of open-weight models (Mistral 7B, Mixtral, and successors) that can be self-hosted or fine-tuned.\n\nThe open-weight releases, several under permissive licenses, made Mistral models a popular foundation for other companies building their own AI products, similar to how Qwen and DeepSeek weights get reused downstream. This means Mistral-derived text shows up in plenty of products that never mention Mistral by name.\n\nEU-based infrastructure and a stated focus on data sovereignty give Mistral a distinct pitch for European businesses subject to GDPR who want an alternative to US-hosted models. Le Chat includes web search, image generation, and a code interpreter alongside standard chat.\n\nFor this directory, Mistral is relevant as another meaningfully different training lineage: its output patterns diverge from GPT/Claude/Gemini in ways that can affect how reliably a given AI detector flags it, particularly for European-language content where Mistral has invested more heavily than some US-based competitors.",
+  "website": "https://chat.mistral.ai",
+  "category": {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "rank": 44,
+  "tags": [
+    "ai-chatbot",
+    "llm",
+    "mistral",
+    "open-weight",
+    "eu",
+    "gdpr",
+    "freemium",
+    "api"
+  ],
+  "topPickFor": ["European Businesses", "Developers", "Privacy-Conscious Users"],
+  "whyIncluded": "Mistral's open-weight models are widely reused as a foundation for other products, and its EU-based training data gives it different behavior on European-language text than US-centric detectors typically expect.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🌬️",
+  "logo": null,
+  "verified": true
+}

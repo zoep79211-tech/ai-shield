@@ -1,0 +1,22 @@
+{
+  "slug": "ai-aware",
+  "name": "AI Aware",
+  "tagline": "Comprehensive AI content detector for businesses and enterprises.",
+  "summary": "AI Aware provides institutional-grade AI content detection with advanced analytics and compliance reporting for organizations.",
+  "description": "AI Aware detects AI-generated content from ChatGPT, GPT-4, Claude, Gemini, and other generative models. It's built for enterprise use with features like batch processing, detailed analytics, compliance reporting, and integrations with content management systems.\n\nThe platform uses machine learning models trained on diverse AI and human writing samples to provide high-accuracy detection. It includes features for tracking AI usage patterns across organizations and generating compliance reports.",
+  "website": "https://aiaware.com",
+  "category": {
+    "id": "ai-detection",
+    "name": "AI Detection"
+  },
+  "price": "Enterprise",
+  "featured": false,
+  "verified": false,
+  "rank": 24,
+  "tags": ["enterprise", "ai-detection", "compliance", "batch-processing", "api"],
+  "topPickFor": ["Enterprise", "Compliance Teams", "Content Managers"],
+  "whyIncluded": "AI Aware fills the enterprise gap with institutional-grade detection, compliance tracking, and detailed analytics for organizations managing AI usage at scale.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🏛️",
+  "logo": null
+}

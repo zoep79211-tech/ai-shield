@@ -1,0 +1,22 @@
+{
+  "slug": "dupli-checker",
+  "name": "Dupli Checker",
+  "tagline": "Free online plagiarism checker with multiple verification tools.",
+  "summary": "Dupli Checker offers a suite of free plagiarism detection and content verification tools for students, teachers, and content creators.",
+  "description": "Dupli Checker provides free plagiarism detection against millions of web pages, academic databases, and published content. The platform also offers additional tools like AI content detection, grammar checking, and paraphrase detection.\n\nWhile the free tier is limited, Dupli Checker Premium offers deeper scanning and faster results. The tool is popular for quick plagiarism checks and is accessible without account creation, making it useful for initial verification before using more advanced tools.",
+  "website": "https://www.duplichecker.com",
+  "category": {
+    "id": "plagiarism-detection",
+    "name": "Plagiarism Detection"
+  },
+  "price": "Free",
+  "featured": false,
+  "verified": false,
+  "rank": 19,
+  "tags": ["free", "plagiarism", "no-signup", "quick-check", "ai-detection-beta"],
+  "topPickFor": ["Students", "Teachers", "Content Creators"],
+  "whyIncluded": "Dupli Checker is a good free entry point for plagiarism checking. Its zero-cost model and no-signup requirement make it accessible for quick verification before committing to paid tools.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🆓",
+  "logo": null
+}

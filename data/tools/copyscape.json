@@ -1,0 +1,22 @@
+{
+  "slug": "copyscape",
+  "name": "Copyscape",
+  "tagline": "Advanced plagiarism detection for online content creators and publishers.",
+  "summary": "Copyscape is a trusted plagiarism detection platform used by publishers, journalists, and content creators to identify copied or duplicated content across the web.",
+  "description": "Copyscape uses advanced algorithms to scan billions of web pages in real-time, detecting exact matches, paraphrased content, and plagiarism. It's particularly useful for content professionals who need to verify the originality of their work or that of contributors.\n\nKey features include document comparison, batch checking, API access for automation, and detailed plagiarism reports. Copyscape Premium offers enhanced detection capabilities and is widely used by professional content creators and publishing houses.",
+  "website": "https://www.copyscape.com",
+  "category": {
+    "id": "plagiarism-detection",
+    "name": "Plagiarism Detection"
+  },
+  "price": "Paid",
+  "featured": false,
+  "verified": true,
+  "rank": 15,
+  "tags": ["plagiarism", "content-check", "api", "paid", "batch-upload"],
+  "topPickFor": ["Publishers", "Journalists", "Content Agencies"],
+  "whyIncluded": "Copyscape has been a industry standard for plagiarism detection since the early 2000s. While not specifically an AI detector, it's the gold standard for detecting copied content and is often used alongside AI detectors for comprehensive verification.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🔗",
+  "logo": null
+}

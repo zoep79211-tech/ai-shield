@@ -1,0 +1,22 @@
+{
+  "slug": "scribd",
+  "name": "Scribd Document Verification",
+  "tagline": "Document authenticity and AI content analysis for publishers.",
+  "summary": "Scribd provides document authenticity verification with AI-generated content detection for publishers and enterprises.",
+  "description": "Scribd's verification service analyzes documents for authenticity, plagiarism, and AI-generated content. Used primarily by publishers and educational platforms to verify document legitimacy and detect artificially-generated submissions.\n\nThe platform combines document fingerprinting with AI analysis to detect suspicious content and writing anomalies indicating AI generation or significant AI assistance.",
+  "website": "https://www.scribd.com",
+  "category": {
+    "id": "document-verification",
+    "name": "Document Verification"
+  },
+  "price": "Paid",
+  "featured": false,
+  "verified": false,
+  "rank": 32,
+  "tags": ["document-verification", "authenticity", "ai-detection", "publisher-focused"],
+  "topPickFor": ["Publishers", "Educational Platforms", "Legal Teams"],
+  "whyIncluded": "Scribd serves the document publishing space where authenticity and AI detection matter for protecting against counterfeit or AI-generated submissions.",
+  "dateAdded": "2026-07-08",
+  "emoji": "📄",
+  "logo": null
+}

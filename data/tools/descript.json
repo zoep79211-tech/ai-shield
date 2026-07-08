@@ -1,0 +1,22 @@
+{
+  "slug": "descript",
+  "name": "Descript",
+  "tagline": "Audio and video editing with AI-powered transcription and detection.",
+  "summary": "Descript combines audio/video editing with AI transcription and includes AI content detection for multimedia workflows.",
+  "description": "Descript is a creative tool for audio and video editing that has integrated AI detection capabilities. Beyond its primary editing functions, Descript analyzes text from transcriptions to identify AI-generated content, useful for podcasters and video creators verifying guest materials.\n\nWhile primarily an editing tool, Descript's AI detection integration makes it valuable for creators who need to verify the authenticity of submitted content or guest materials.",
+  "website": "https://www.descript.com",
+  "category": {
+    "id": "audio-video-tools",
+    "name": "Audio/Video Tools"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "verified": false,
+  "rank": 26,
+  "tags": ["audio-video", "editing", "ai-detection", "transcription", "freemium"],
+  "topPickFor": ["Podcasters", "Video Creators", "Content Producers"],
+  "whyIncluded": "Descript serves the audio/video creator space where AI detection is becoming important for verifying guest materials and transcribed content.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🎬",
+  "logo": null
+}

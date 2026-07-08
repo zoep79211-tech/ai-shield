@@ -1,0 +1,37 @@
+{
+  "slug": "passed-ai",
+  "name": "Passed.ai",
+  "tagline": "Detects AI content that has been humanized or paraphrased.",
+  "summary": "Passed.ai specialises in detecting AI-generated text that has been run through paraphrasing tools or AI humanizers — a growing gap in most detectors. It offers sentence-level highlighting, detailed PDF reports, LMS integrations, and institutional pricing for schools and universities.",
+  "description": "Passed.ai addresses a specific and growing problem: AI-generated content that has been deliberately modified to evade detection. As AI humanizer tools proliferated through 2023 and 2024, students and content producers began using them to rewrite AI output before submitting it, exploiting the blind spots in first-generation detectors.\n\nThe tool's detection model was trained with this evasion pattern in mind. It analyses text for structural and statistical signatures that persist even after paraphrasing — patterns in sentence construction, word choice distributions, and semantic coherence that differ between genuinely human writing and humanized AI output.\n\nThe sentence-level view is particularly informative here. Because humanized AI content is often inconsistent — some sentences emerge from the rewrite looking more natural than others — the per-sentence breakdown helps reviewers identify the passages most likely to be AI-origin even within a document that passes a global-level check.\n\nLMS integration covers Canvas, Blackboard, and Moodle. The PDF report output is designed for institutional documentation — the kind of evidence trail that academic integrity proceedings require. Institutional pricing is available for schools and universities that want to deploy it at scale.\n\nAs a paid-only tool without a meaningful free tier, Passed.ai is best suited to institutions or professional educators who have a specific problem with humanized AI submissions, rather than individual users doing occasional checks.",
+  "website": "https://passed.ai",
+  "category": {
+    "id": "ai-detection",
+    "name": "AI Detection"
+  },
+  "price": "Paid",
+  "featured": false,
+  "rank": 9,
+  "tags": [
+    "ai-detection",
+    "anti-humanizer",
+    "sentence-level",
+    "academic",
+    "enterprise",
+    "lms-integration",
+    "pdf-reports",
+    "paid",
+    "institutional"
+  ],
+  "topPickFor": [
+    "University Professors",
+    "School Teachers",
+    "Academic Integrity Officers",
+    "Curriculum Designers"
+  ],
+  "dateAdded": "2025-01-01",
+  "emoji": "🏫",
+  "logo": null,
+  "whyIncluded": "Most detectors fail against paraphrased or \"humanized\" AI text. Passed.ai specialises in exactly that gap, which makes it worth knowing about even if it is not your primary tool.",
+  "verified": false
+}

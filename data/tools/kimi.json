@@ -1,0 +1,31 @@
+{
+  "slug": "kimi",
+  "name": "Kimi",
+  "tagline": "Moonshot AI's chatbot, known for very long context windows and strong Chinese support.",
+  "summary": "Kimi is Moonshot AI's AI chatbot, popular for its long-context handling (able to ingest very large documents in a single conversation) and strong bilingual Chinese/English performance. Available as a free chat app and an API.",
+  "description": "Kimi is built by Moonshot AI, a Beijing-based lab, and first stood out for supporting an unusually large context window at a time when most competitors capped out much lower — letting users upload entire books or large codebases and ask questions across the whole document. That long-context focus remains a core differentiator.\n\nThe chat app supports document upload (PDF, Word, PPT), web search grounding for current-events questions, and strong performance in both Chinese and English, making it a common choice for bilingual research and translation-adjacent work.\n\nKimi K2, Moonshot's more recent open-weight release, drew attention for agentic tool-use performance competitive with larger closed models, and — like DeepSeek and Qwen — has been adopted as a base model by smaller downstream products.\n\nFor this directory, Kimi is relevant as a growing, less-Western-calibrated source of AI-generated text. As with DeepSeek and Qwen, detectors trained primarily on GPT/Claude/Gemini output don't always generalize cleanly to Kimi's writing patterns, which is worth factoring in in any detection workflow.",
+  "website": "https://kimi.moonshot.cn",
+  "category": {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "rank": 42,
+  "tags": [
+    "ai-chatbot",
+    "llm",
+    "kimi",
+    "moonshot-ai",
+    "long-context",
+    "open-weight",
+    "freemium",
+    "api"
+  ],
+  "topPickFor": ["Researchers", "Bilingual Users", "Long-Document Analysis"],
+  "whyIncluded": "Kimi's very long context window and growing adoption as a base model for downstream tools make it an increasingly common, and under-calibrated-for, source of AI-generated text.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🌙",
+  "logo": null,
+  "verified": true
+}

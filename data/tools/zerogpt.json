@@ -1,0 +1,35 @@
+{
+  "slug": "zerogpt",
+  "name": "ZeroGPT",
+  "tagline": "Instant AI detection with no account required.",
+  "summary": "ZeroGPT provides fast AI writing detection with no registration required. Users paste text or upload a file and receive an overall AI percentage score with basic sentence-level highlighting. A browser extension is available. Free for basic use with optional paid plans for higher limits.",
+  "description": "ZeroGPT is one of the most widely used free AI detectors, primarily because it removes all friction from the detection process. There is no account creation, no email verification, and no credit system to manage — paste text and get a result in seconds.\n\nThe output is a straightforward percentage score indicating the likelihood that the text is AI-generated, accompanied by a sentence-level breakdown that highlights suspicious passages. The interface is intentionally simple: a text box, a button, and a result. This makes it accessible to users who are not technically sophisticated and just want a quick answer.\n\nThe browser extension extends this simplicity to the browsing context, letting users scan web page text or content in other browser-based tools without switching tabs.\n\nAccuracy is generally rated lower than premium alternatives, and the tool has a reputation for more variable false positive rates than paid options. For casual use — a student checking their own writing, a blogger spot-checking an article — this level of accuracy is usually sufficient. For high-stakes institutional decisions, a more rigorously validated tool is preferable.\n\nThe free tier covers a generous amount of text per day. Paid plans remove limits and add features like batch processing and API access.",
+  "website": "https://zerogpt.com",
+  "category": {
+    "id": "ai-detection",
+    "name": "AI Detection"
+  },
+  "price": "Free",
+  "featured": false,
+  "rank": 7,
+  "tags": [
+    "ai-detection",
+    "free",
+    "no-signup",
+    "browser-extension",
+    "sentence-level",
+    "quick-scan",
+    "chatgpt"
+  ],
+  "topPickFor": [
+    "Students",
+    "Casual Users",
+    "Bloggers",
+    "Individual Writers"
+  ],
+  "dateAdded": "2025-01-01",
+  "emoji": "🆓",
+  "logo": null,
+  "whyIncluded": "ZeroGPT is the quickest zero-friction spot check available: paste, scan, done, no registration. Accuracy is less consistent than the leaders, but as a free second opinion it earns its slot.",
+  "verified": false
+}

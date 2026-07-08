@@ -1,0 +1,22 @@
+{
+  "slug": "detector-api",
+  "name": "DetectorAPI",
+  "tagline": "Developer-friendly API for AI detection integration.",
+  "summary": "DetectorAPI provides a simple REST API for developers to integrate AI detection capabilities into their applications and workflows.",
+  "description": "DetectorAPI abstracts away the complexity of AI detection, offering a clean, developer-friendly interface to detect AI-generated text from any model. It supports batch processing, custom fine-tuning, and real-time detection.\n\nBuilt for developers and startups who need to add AI detection to their platforms without building detection models from scratch. Pay-as-you-go pricing makes it accessible for teams of any size.",
+  "website": "https://detectorapi.com",
+  "category": {
+    "id": "ai-detection-api",
+    "name": "AI Detection API"
+  },
+  "price": "Paid",
+  "featured": false,
+  "verified": false,
+  "rank": 25,
+  "tags": ["api", "developer", "pay-per-use", "batch-processing", "real-time"],
+  "topPickFor": ["Developers", "Startups", "SaaS Platforms"],
+  "whyIncluded": "DetectorAPI serves developers who need to integrate AI detection into their platforms programmatically, filling the API-first detection niche.",
+  "dateAdded": "2026-07-08",
+  "emoji": "⚙️",
+  "logo": null
+}

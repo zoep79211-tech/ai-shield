@@ -1,0 +1,32 @@
+{
+  "slug": "claude",
+  "name": "Claude",
+  "tagline": "Anthropic's AI assistant, known for long-context reasoning and careful writing.",
+  "summary": "Claude is Anthropic's AI chatbot, built on the Claude model family (Opus, Sonnet, Haiku). It's known for strong long-document handling, careful reasoning, and a writing style that tends to read more naturally than average — one reason Claude output is frequently under-flagged by weaker AI detectors.",
+  "description": "Claude is Anthropic's family of large language models, offered as a consumer chat product, a developer API, and integrations across tools like Slack and various IDEs. The current lineup spans Opus (highest capability), Sonnet (balanced), and Haiku (fastest, cheapest) tiers.\n\nClaude is frequently used for long-document work — summarizing contracts, analyzing research papers, reviewing codebases — thanks to a large context window that lets it hold entire documents or multi-file projects in memory during a conversation. Artifacts, a feature that renders code, documents, and diagrams in a side panel, is a distinguishing part of the interface for iterative work.\n\nFor this directory, Claude is relevant primarily as a detection benchmark. Independent testing has repeatedly shown that Claude's prose style — varied sentence length, fewer of the stock transitional phrases common in GPT output — causes it to score lower on AI-probability than ChatGPT or Gemini text on several detectors, even before any paraphrasing. That's a genuinely useful thing to know if you're evaluating how much to trust a detector's score on a given document.\n\nFree access is rate-limited; the Pro plan raises usage limits and adds access to more capable models, and Team/Enterprise plans add collaboration and admin features.",
+  "website": "https://claude.ai",
+  "category": {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots"
+  },
+  "price": "Freemium",
+  "featured": true,
+  "rank": 38,
+  "tags": [
+    "ai-chatbot",
+    "llm",
+    "anthropic",
+    "claude",
+    "writing",
+    "coding",
+    "long-context",
+    "freemium",
+    "api"
+  ],
+  "topPickFor": ["Developers", "Researchers", "Long-Document Analysis", "Professionals"],
+  "whyIncluded": "Claude's writing style is measurably harder for several detectors to flag than other major chatbots, which makes it a useful reference point when judging how much weight to put on any single detection score.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🧡",
+  "logo": null,
+  "verified": true
+}

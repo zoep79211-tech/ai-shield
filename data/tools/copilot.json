@@ -1,0 +1,31 @@
+{
+  "slug": "copilot",
+  "name": "Microsoft Copilot",
+  "tagline": "Microsoft's AI assistant, built into Windows, Edge, and Microsoft 365.",
+  "summary": "Copilot is Microsoft's AI assistant, powered by OpenAI's models and built directly into Windows, Edge, Bing, and Microsoft 365 apps like Word, Excel, and Outlook. Widely used in corporate environments where Microsoft 365 is already standard.",
+  "description": "Copilot is Microsoft's brand for AI assistance across its entire product line, running on OpenAI models under a long-standing partnership. It appears as a taskbar assistant in Windows, a sidebar in Edge, the engine behind Bing's AI search answers, and — for enterprise users — an integrated writing and analysis assistant inside Word, Excel, PowerPoint, and Outlook.\n\nThe Microsoft 365 Copilot tier is the most consequential version for detection purposes: it can draft entire documents in Word, write formulas and summarize data in Excel, generate slide decks in PowerPoint, and draft email replies in Outlook, all using organizational data the user already has access to. This puts AI-generated text directly into everyday business documents at a scale most standalone chatbots don't reach, because it doesn't require actively opening a separate AI tool.\n\nThe consumer version (free, in Windows and Edge) covers general chat, web-grounded answers, and image generation, similar in scope to ChatGPT's free tier.\n\nFor this directory, Copilot is relevant for the same reason Meta AI is: default, frictionless integration into tools people already use for work means Copilot-generated text turns up in business documents, emails, and presentations without anyone deliberately choosing to \"use an AI tool\" — a distinct detection scenario from catching essays or blog posts.",
+  "website": "https://copilot.microsoft.com",
+  "category": {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "rank": 46,
+  "tags": [
+    "ai-chatbot",
+    "llm",
+    "microsoft",
+    "copilot",
+    "office",
+    "enterprise",
+    "freemium",
+    "openai"
+  ],
+  "topPickFor": ["Enterprise Users", "Microsoft 365 Users", "Professionals"],
+  "whyIncluded": "Copilot's default integration into Word, Excel, and Outlook puts AI-generated text directly into everyday business documents, a workplace detection scenario distinct from standalone chatbot use.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🪟",
+  "logo": null,
+  "verified": true
+}

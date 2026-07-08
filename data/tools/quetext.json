@@ -1,0 +1,22 @@
+{
+  "slug": "quetext",
+  "name": "Quetext",
+  "tagline": "Advanced plagiarism detection with deep web search.",
+  "summary": "Quetext uses AI-powered deep web crawling to detect plagiarism and paraphrased content across billions of online sources and databases.",
+  "description": "Quetext distinguishes itself through deep web search capabilities that go beyond surface-level matches, identifying paraphrased content, translated plagiarism, and subtle variations. The platform uses machine learning to understand semantic similarity, catching plagiarism that basic string-matching tools miss.\n\nQuetect's AI analysis identifies suspicious writing patterns, citation anomalies, and content that doesn't match the author's usual style. While primarily a plagiarism detector, its pattern recognition can flag potentially AI-generated sections.",
+  "website": "https://www.quetext.com",
+  "category": {
+    "id": "plagiarism-detection",
+    "name": "Plagiarism Detection"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "verified": false,
+  "rank": 18,
+  "tags": ["plagiarism", "deep-search", "ai-powered", "freemium", "paraphrase-detection"],
+  "topPickFor": ["Educators", "Students", "Content Creators"],
+  "whyIncluded": "Quetext's deep web search and AI-powered paraphrase detection make it useful for catching sophisticated plagiarism attempts that simpler checkers miss.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🔎",
+  "logo": null
+}

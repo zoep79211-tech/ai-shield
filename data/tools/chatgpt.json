@@ -1,0 +1,31 @@
+{
+  "slug": "chatgpt",
+  "name": "ChatGPT",
+  "tagline": "OpenAI's flagship conversational AI, built on the GPT model family.",
+  "summary": "ChatGPT is OpenAI's general-purpose AI chatbot, used for writing, coding, research, and everyday Q&A. It's the model most AI detectors are calibrated against, making it the reference point for the entire AI-detection category.",
+  "description": "ChatGPT launched in November 2022 and is widely credited with starting the current wave of consumer AI adoption — and, indirectly, the AI-detection industry that exists to catch its output. It runs on OpenAI's GPT model family, with GPT-5 currently powering the flagship experience.\n\nThe product covers a wide range of use cases: drafting and editing text, summarizing documents, writing and debugging code, analyzing uploaded files and images, and browsing the web for current information. Custom GPTs let users build task-specific assistants without writing code, and the API extends the same models into third-party products.\n\nFor this directory, ChatGPT matters less as a tool to review and more as context: its writing patterns (predictable phrasing, consistent sentence structure, a distinctive vocabulary) are the primary signal every AI detector is trained to catch. Understanding how ChatGPT writes makes it easier to understand why detectors flag what they flag — and why paraphrased or heavily edited ChatGPT output is so much harder to catch.\n\nFree access covers GPT-5 with usage limits; Plus, Team, and Enterprise plans raise limits and add features like faster response times, priority access to new models, and admin controls.",
+  "website": "https://chatgpt.com",
+  "category": {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots"
+  },
+  "price": "Freemium",
+  "featured": true,
+  "rank": 37,
+  "tags": [
+    "ai-chatbot",
+    "llm",
+    "openai",
+    "gpt",
+    "writing",
+    "coding",
+    "freemium",
+    "api"
+  ],
+  "topPickFor": ["General Users", "Developers", "Content Writers", "Students"],
+  "whyIncluded": "ChatGPT is the model most AI detectors are built and calibrated against. It's listed here as the reference point for understanding what \"AI-written text\" actually looks like to a detector.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🤖",
+  "logo": null,
+  "verified": true
+}

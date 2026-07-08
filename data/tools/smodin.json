@@ -1,0 +1,22 @@
+{
+  "slug": "smodin",
+  "name": "Smodin",
+  "tagline": "Multi-language plagiarism and AI detection for global content.",
+  "summary": "Smodin detects plagiarism and AI-generated content across 100+ languages with translation and content analysis tools.",
+  "description": "Smodin is a multi-purpose content verification tool that combines plagiarism detection with AI writing identification. It supports 100+ languages, making it particularly useful for organizations working with international content.\n\nBeyond detection, Smodin includes writing tools, essay generation detection, and content analysis. The multi-language support makes it one of the few AI detection tools truly built for global use cases.",
+  "website": "https://www.smodin.io",
+  "category": {
+    "id": "multilingual-detection",
+    "name": "Multilingual Detection"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "verified": false,
+  "rank": 30,
+  "tags": ["multilingual", "plagiarism", "ai-detection", "100-languages", "freemium"],
+  "topPickFor": ["International Teams", "Global Publishers", "Translation Services"],
+  "whyIncluded": "Smodin's 100+ language support makes it unique for organizations needing AI detection across multiple languages and regions.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🌍",
+  "logo": null
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "ai-content-detector",
+  "name": "AI Content Detector",
+  "tagline": "Universal AI text detection tool with browser extension.",
+  "summary": "AI Content Detector is a browser extension and web tool that detects AI-generated content from any source, anywhere you encounter text online.",
+  "description": "Available as both a browser extension and web application, AI Content Detector analyzes any text to determine likelihood of AI generation. Users paste text or install the extension to check content directly on websites.\n\nThe tool provides probability scores and reasoning for its assessments. While not as specialized as academic-focused detectors, it's useful for casual users wanting quick verification of content they encounter online.",
+  "website": "https://www.aicontentdetector.ai",
+  "category": {
+    "id": "ai-detection",
+    "name": "AI Detection"
+  },
+  "price": "Free",
+  "featured": false,
+  "verified": false,
+  "rank": 34,
+  "tags": ["free", "ai-detection", "browser-extension", "universal", "instant"],
+  "topPickFor": ["Casual Users", "Researchers", "Content Readers"],
+  "whyIncluded": "AI Content Detector provides instant, accessible AI detection for everyday users encountering content across the web.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🔍",
+  "logo": null
+}

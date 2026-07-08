@@ -1,0 +1,22 @@
+{
+  "slug": "plag-scan",
+  "name": "PlagScan",
+  "tagline": "Comprehensive plagiarism detection with institutional support.",
+  "summary": "PlagScan is a plagiarism detection platform trusted by educational institutions worldwide, combining advanced detection algorithms with institutional management features.",
+  "description": "PlagScan uses advanced algorithms to detect plagiarism, paraphrasing, and AI-generated content. The platform is designed for institutional use, offering features like bulk assignment checking, detailed reporting, and integration with major learning management systems.\n\nPlagScan's strength is in educational settings where teachers need to manage submissions from multiple students and generate detailed plagiarism reports. The tool also includes AI detection capabilities to identify artificially-generated or heavily AI-assisted text.",
+  "website": "https://www.plagscan.com",
+  "category": {
+    "id": "academic-plagiarism",
+    "name": "Academic Plagiarism Detection"
+  },
+  "price": "Paid",
+  "featured": false,
+  "verified": false,
+  "rank": 23,
+  "tags": ["academic", "plagiarism", "ai-detection", "institutional", "bulk-checking", "lms"],
+  "topPickFor": ["Universities", "Schools", "Educational Institutions"],
+  "whyIncluded": "PlagScan is specifically designed for academic institutions managing plagiarism at scale, with AI detection built into their workflow.",
+  "dateAdded": "2026-07-08",
+  "emoji": "📚",
+  "logo": null
+}

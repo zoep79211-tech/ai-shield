@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens — exact values from the design system spec.
+ * No default Tailwind palette colors anywhere in the app.
+ */
+@theme {
+  /* Surfaces */
+  --color-base: #0b0d12;
+  --color-surface: #14161d;
+  --color-surface-hover: #1b1e27;
+  --color-edge: #2a2d38;
+
+  /* Accent — refined violet, used sparingly */
+  --color-accent: #6c5ce7;
+  --color-accent-hover: #8377ef;
+  --color-accent-soft: rgb(108 92 231 / 0.12);
+  --color-accent-edge: rgb(108 92 231 / 0.3);
+
+  /* Text */
+  --color-fg: #f4f4f6;
+  --color-fg-secondary: #9ca0ae;
+  --color-fg-muted: #6b6f7d;
+
+  /* Semantic */
+  --color-success: #34d399;
+
+  /* Typography — Inter via next/font (self-hosted, no FOUT) */
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  /* Lexend — geometric display face reserved for large hero headings */
+  --font-display: var(--font-lexend), var(--font-inter), system-ui, sans-serif;
+  --tracking-caps: 0.04em;
+  --tracking-heading: -0.02em;
+
+  /* Radius */
+  --radius-card: 16px;
+  --radius-control: 10px;
+
+  /* Motion */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Base */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-base);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-fg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/*
+ * Card entrance: fade-up on scroll. The `.reveal` class is toggled to
+ * `.is-visible` by an IntersectionObserver in the directory explorer.
+ * Users with reduced-motion get content immediately.
+ */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 500ms var(--ease-out-soft),
+    transform 500ms var(--ease-out-soft);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Scrollbar styling for dark theme */
+::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-edge);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}

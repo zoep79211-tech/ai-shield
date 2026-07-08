@@ -1,0 +1,31 @@
+{
+  "slug": "deepseek",
+  "name": "DeepSeek",
+  "tagline": "Open-weight Chinese AI models with strong reasoning at a fraction of the cost.",
+  "summary": "DeepSeek is a Chinese AI lab whose open-weight models (DeepSeek-V3, DeepSeek-R1) made global headlines for matching frontier-model reasoning performance at dramatically lower training and inference cost. Widely used via its chat app, API, and self-hosted deployments.",
+  "description": "DeepSeek's R1 release in January 2025 was a genuine inflection point: a reasoning model that matched OpenAI's o1 on several benchmarks, released with open weights, at a training cost reported to be a fraction of comparable Western models. That combination — frontier performance, open weights, low cost — made it one of the most-downloaded AI apps globally within days of release.\n\nThe model family is available three ways: the free DeepSeek chat app and website, the API (priced well below equivalent OpenAI/Anthropic models), and self-hosted deployment of the open weights for teams that want to run inference on their own infrastructure. The self-hosting option is a genuine differentiator — most competing frontier models are closed-weight and API-only.\n\nDeepSeek's reasoning mode shows its chain-of-thought before the final answer, which is useful for verifying how it arrived at a conclusion on math, coding, or logic problems.\n\nFor this directory, DeepSeek is relevant both as a high-volume text source (its low cost has made it popular for bulk content generation) and as a detection edge case: because it's trained differently from GPT/Claude/Gemini, its output patterns don't always match what detectors calibrated on Western models expect, which can affect detection accuracy in either direction.",
+  "website": "https://www.deepseek.com",
+  "category": {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "rank": 40,
+  "tags": [
+    "ai-chatbot",
+    "llm",
+    "deepseek",
+    "open-weight",
+    "reasoning",
+    "self-hosted",
+    "freemium",
+    "api"
+  ],
+  "topPickFor": ["Developers", "Cost-Conscious Users", "Self-Hosting Teams"],
+  "whyIncluded": "DeepSeek's open-weight, low-cost models have made it a major source of AI-generated text, and its different training approach means it doesn't always behave like Western models when run through a detector — worth knowing when evaluating a detection score.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🐋",
+  "logo": null,
+  "verified": true
+}

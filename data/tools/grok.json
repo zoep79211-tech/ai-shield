@@ -1,0 +1,31 @@
+{
+  "slug": "grok",
+  "name": "Grok",
+  "tagline": "xAI's chatbot, built into X (Twitter) with real-time access to posts.",
+  "summary": "Grok is xAI's AI chatbot, deeply integrated into X (formerly Twitter), with real-time access to posts on the platform. Known for a more casual, less filtered tone than most competitors, and for generating a large volume of text and replies directly inside X.",
+  "description": "Grok is developed by xAI and is most commonly encountered through its integration inside X, where it can summarize trending topics, explain posts, generate replies, and analyze images and video shared on the platform. A standalone app and web client are also available.\n\nCompared to ChatGPT, Claude, and Gemini, Grok is positioned with a more casual, sometimes irreverent tone, and looser content restrictions — a deliberate brand choice by xAI. It has real-time access to X's post firehose, which lets it answer questions about current events and trending discussions that other chatbots without live web access can't.\n\nGrok is also used to generate images (via integrated image models) and, on X, a significant volume of auto-generated reply text — meaning Grok-authored content shows up in public feeds far more passively than output from chatbots people only use in a dedicated app.\n\nFor this directory, Grok matters because of that passive distribution: a large amount of Grok-generated text (replies, summaries, image captions) appears in public social content without a reader ever opening a chatbot, which is directly relevant to why AI-detection tools matter for social and SEO content moderation, not just academic work.",
+  "website": "https://grok.com",
+  "category": {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "rank": 43,
+  "tags": [
+    "ai-chatbot",
+    "llm",
+    "grok",
+    "xai",
+    "social-media",
+    "real-time",
+    "freemium",
+    "api"
+  ],
+  "topPickFor": ["X (Twitter) Users", "Social Media Managers", "General Users"],
+  "whyIncluded": "Grok's deep integration into X means it generates a large volume of public-facing text (replies, summaries) outside a typical chatbot interface, which is directly relevant to social-content detection use cases.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🚀",
+  "logo": null,
+  "verified": true
+}

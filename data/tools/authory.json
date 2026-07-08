@@ -1,0 +1,22 @@
+{
+  "slug": "authory",
+  "name": "Authory",
+  "tagline": "Author identity verification and AI content detection for publishers.",
+  "summary": "Authory verifies author identity and detects AI-generated content for media outlets and publishing platforms.",
+  "description": "Authory combines author verification with AI detection, designed for newsrooms and publishing platforms that need to ensure content authenticity. It analyzes writing patterns to verify the claimed author and detect AI-generated or significantly AI-assisted text.\n\nThe platform is built for editorial workflows where verifying both author identity and content authenticity is critical. Used by media outlets concerned about deepfakes and AI-generated misinformation.",
+  "website": "https://www.authory.com",
+  "category": {
+    "id": "content-verification",
+    "name": "Content Verification"
+  },
+  "price": "Enterprise",
+  "featured": false,
+  "verified": false,
+  "rank": 27,
+  "tags": ["enterprise", "author-verification", "ai-detection", "media", "journalism"],
+  "topPickFor": ["Newsrooms", "Publishers", "Media Outlets"],
+  "whyIncluded": "Authory addresses the media/journalism use case where both author identity and AI detection matter for combating misinformation.",
+  "dateAdded": "2026-07-08",
+  "emoji": "📰",
+  "logo": null
+}

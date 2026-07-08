@@ -1,0 +1,22 @@
+{
+  "slug": "perplexity-analysis",
+  "name": "Perplexity Analysis",
+  "tagline": "Statistical text analysis for detecting unusual writing patterns.",
+  "summary": "Perplexity Analysis uses linguistic and statistical analysis to detect unusual writing patterns indicative of AI generation or content anomalies.",
+  "description": "While 'perplexity' is a technical metric used in AI detection (measuring how surprised an AI model is by text), Perplexity Analysis tools specifically use this metric to flag content that doesn't match expected linguistic patterns.\n\nThe analysis works by examining word choice patterns, sentence structure, and statistical properties of text. Content that significantly differs from human writing norms in these dimensions gets flagged for potential AI origin.",
+  "website": "https://perplexity-analysis.com",
+  "category": {
+    "id": "ai-detection",
+    "name": "AI Detection"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "verified": false,
+  "rank": 36,
+  "tags": ["ai-detection", "statistical-analysis", "freemium", "technical"],
+  "topPickFor": ["Researchers", "Linguists", "Advanced Users"],
+  "whyIncluded": "Perplexity Analysis provides a statistical, linguistic approach to AI detection useful for researchers and those wanting technical details.",
+  "dateAdded": "2026-07-08",
+  "emoji": "📊",
+  "logo": null
+}

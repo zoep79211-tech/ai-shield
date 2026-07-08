@@ -1,0 +1,22 @@
+{
+  "slug": "plagium",
+  "name": "Plagium",
+  "tagline": "Simple plagiarism detection with reverse-plagiarism checking.",
+  "summary": "Plagium offers straightforward plagiarism detection and a unique reverse-plagiarism feature to find where your content has been copied elsewhere online.",
+  "description": "Plagium provides two-way plagiarism checking: traditional detection to see if your content contains plagiarism, and reverse detection to discover if your content has been stolen and republished elsewhere.\n\nThe tool is free for basic checks with optional premium features for detailed reports and historical scanning. Plagium's reverse-plagiarism feature is particularly useful for content creators and publishers who want to protect their original work.",
+  "website": "https://www.plagium.com",
+  "category": {
+    "id": "plagiarism-detection",
+    "name": "Plagiarism Detection"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "verified": false,
+  "rank": 22,
+  "tags": ["free", "plagiarism", "reverse-plagiarism", "freemium", "simple"],
+  "topPickFor": ["Content Creators", "Publishers", "Students"],
+  "whyIncluded": "Plagium's reverse-plagiarism feature is unique among plagiarism checkers, making it valuable for content creators who want to protect their original work from theft.",
+  "dateAdded": "2026-07-08",
+  "emoji": "🔄",
+  "logo": null
+}
