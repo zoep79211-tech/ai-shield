@@ -1,0 +1,30 @@
+{
+  "slug": "orkas",
+  "name": "Orkas",
+  "tagline": "Draft and revise documents in a desktop AI project workspace.",
+  "summary": "Orkas is an MIT-licensed, local-first desktop workspace for drafting documents from project files and revising the result with specialist AI agents.",
+  "description": "Orkas combines a chat-led Commander with writing and office-document specialists. In a desktop project, an illustrative workflow is to bring in meeting notes and an outline, ask for a structured brief, review the draft, and produce an editable Word file.\n\nThe desktop app runs on macOS and Windows. Workspace files stay local by default, and remote model or optional managed services may have their own usage costs.",
+  "website": "https://orkas.ai/?source=gh_aishield&lang=en",
+  "category": {
+    "id": "writing-tools",
+    "name": "Writing Tools"
+  },
+  "price": "Freemium",
+  "featured": false,
+  "verified": false,
+  "rank": 99,
+  "tags": [
+    "writing",
+    "documents",
+    "desktop",
+    "open-source"
+  ],
+  "topPickFor": [
+    "Content Writers",
+    "Professionals"
+  ],
+  "whyIncluded": "A desktop writing workflow that brings source material, agent-assisted drafting and an editable output into one project.",
+  "dateAdded": "2026-12-16",
+  "emoji": "📝",
+  "logo": null
+}
